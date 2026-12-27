@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Политика конфиденциальности — calendar-bot</title><link rel="stylesheet" href="style.css"></head><body>
+<p><a href="./">calendar-bot</a></p>
+<h1>Политика конфиденциальности</h1>
+<p>Действует с 28 декабря 2026 года.</p>
+<h2>Какие данные получает бот</h2>
+<ul>
+<li><b>Google Календарь:</b> события основного календаря, его название и часовой пояс.</li>
+<li><b>Telegram:</b> номер учётной записи и то, что пользователь сам присылает боту: текст, голосовые, фото, PDF.</li>
+</ul>
+<h2>Для чего</h2>
+<p>Только чтобы показывать, создавать, изменять и отменять события и напоминать о них. Данные не продаются, не используются для рекламы и для обучения моделей.</p>
+<h2>Кому они передаются</h2>
+<ul>
+<li><b>Anthropic (Claude API):</b> текст сообщений, фото и PDF, а вместе с ними список ближайших событий календаря: название, время, участники, примечание. Это нужно, чтобы понять просьбу, например «перенеси тренировку». Как Anthropic хранит данные, описано в <a href="https://privacy.claude.com/">её правилах</a>.</li>
+<li><b>Telegram:</b> через него идёт переписка с ботом, в том числе напоминания с названиями событий.</li>
+</ul>
+<p>Голос распознаётся на сервере бота и другим службам для распознавания не передаётся. Больше данные никому не передаются, кроме случаев, когда этого требует закон.</p>
+<h2>Хранение и защита</h2>
+<p>События, настройки и ключ доступа к календарю хранятся на арендованном сервере в файлах с ограниченным доступом. Присланные файлы удаляются с сервера после обработки. С Google, Telegram и Anthropic бот связывается по защищённому соединению. Содержимое календаря человек не просматривает, кроме случаев, когда это нужно для исправления ошибки или безопасности.</p>
+<h2>Как отозвать доступ и удалить данные</h2>
+<p>Отозвать доступ можно в любой момент: <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Чтобы удалить данные с сервера, напишите владельцу бота: его почта указана на экране согласия Google. При удалении стираются база и ключ доступа.</p>
+<h2>Правила Google</h2>
+<p>Использование и передача сведений, полученных из Google API, соответствуют <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, включая требования Limited Use.</p>
+<hr>
+<div lang="en" id="en">
+<h1>Privacy policy</h1>
+<p>Effective 28 December 2026.</p>
+<p><b>Data accessed.</b> Google Calendar: events of the primary calendar, its name and time zone. Telegram: the account number and whatever the user sends to the bot (text, voice, photos, PDF).</p>
+<p><b>Use.</b> Only to show, create, change and cancel events and to send reminders. Data is not sold and is not used for advertising or for training models.</p>
+<p><b>Sharing.</b> Message text, photos, PDFs and, along with them, a list of upcoming calendar events (title, time, participants, note) are sent to Anthropic (Claude API) to understand the request, such as “move the training”; see <a href="https://privacy.claude.com/">its data practices</a>. Messages and reminders pass through Telegram. Voice is transcribed on the bot's own server. Data is not shared with anyone else unless the law requires it.</p>
+<p><b>Storage and protection.</b> Events, settings and the calendar access token are kept on a rented server in files with restricted access. Files sent to the bot are deleted from the server after processing. Connections to Google, Telegram and Anthropic are encrypted. No person reads calendar content unless it is needed to fix an error or for security.</p>
+<p><b>Revoking access and deletion.</b> Access can be revoked at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. To delete data from the server, write to the owner at the email shown on the Google consent screen; the database and the access token are then erased.</p>
+<p>The use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+</div>
+</body></html>

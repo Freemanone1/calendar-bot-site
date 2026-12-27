@@ -1,0 +1,4 @@
+:root{color-scheme:light dark}
+body{font:17px/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:2.5rem 1.25rem}
+h1{font-size:1.9rem;line-height:1.2}h2{font-size:1.2rem;margin-top:2rem}
+hr{margin:3rem 0;border:0;border-top:1px solid #8886}
